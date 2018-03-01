@@ -1,1 +1,0 @@
-- Stor bokstav på första Ordet
